@@ -1,91 +1,90 @@
-# Hi, I'm Kaic 👋
+Hi, I'm Kaic 👋
 
-I'm a **Web Developer with a strong PHP background**, working primarily with **Laravel and Vue.js**, and applying **integrations, automation, and data pipelines** to solve real-world business problems.
+I'm a Software Engineer focused on building scalable systems, integrations, and data-driven workflows.
 
-My work sits at the intersection of **web development, system integration, and data integrity**, often dealing with messy inputs, legacy systems, and production constraints.
+My experience spans backend engineering, automation, and structured data processing — designing solutions that operate reliably under real production constraints, legacy systems, and business-critical environments.
 
----
+Rather than focusing on a single stack, I work across technologies such as Laravel, Node.js, Vue, React, Next.js, Python and SQL, choosing tools based on system needs — not trends.
 
-## What I do
+───────────────
 
-- Develop and maintain **web applications** using PHP, Laravel, and Vue.js
-- Design and implement **system integrations** between CMS, ERPs, spreadsheets, APIs, and external providers
-- Build **automation workflows** to reduce manual work and operational risk (n8n, Node.js)
-- Perform **SQL audits and data integrity fixes** in production systems, especially involving financial and contractual data
-- Use **WordPress as a platform**, not just a CMS, structuring content with ACF, CPTs, and REST APIs
-- Deliver solutions under **real production constraints**, prioritizing safety, traceability, and maintainability
+WHAT I BUILD
 
----
+• Scalable web systems and internal platforms
+• Reliable API integrations and automation workflows
+• Structured data pipelines and reconciliation routines
+• Production-safe data validation and correction processes
+• CMS-based systems structured beyond basic content management
 
-## Technical focus
+I operate at the intersection of systems architecture, integration design, and data consistency.
 
-My day-to-day work frequently involves:
+───────────────
 
-- Reconciling inconsistencies between **contracted, realized, appropriated, and billed values**
-- Writing **auditable and controlled SQL queries** for analysis and correction
-- Designing **idempotent pipelines** that can be safely reprocessed
-- Adapting technical solutions to **tooling and business limitations** instead of forcing idealized architectures
-- Standardizing data, media, and workflows across multiple client projects
+ENGINEERING FOCUS
 
----
+My day-to-day work often involves:
 
-## Tech Stack
+• Designing systems that tolerate messy, real-world inputs
+• Building idempotent and reprocessable automation flows
+• Structuring backend logic to ensure traceability and safety
+• Modeling databases for reliability and performance
+• Translating business rules into robust technical implementations
+• Evolving legacy systems without breaking production
 
-**Backend**
-- PHP, Laravel
-- MySQL / SQL (auditing, reconciliation, correction)
+I prioritize maintainability, observability, and operational stability over short-term shortcuts.
 
-**Frontend**
-- Vue.js
-- HTML, CSS
+───────────────
 
-**Automation & Integrations**
-- n8n
-- Node.js
-- REST APIs
-- Webhooks
+TECHNICAL STACK
 
-**CMS & Content Platforms**
-- WordPress
-- Advanced Custom Fields (ACF)
-- Custom Post Types
-- REST API
-- Elementor (when required)
+Backend & Systems
+• PHP (Laravel)
+• Node.js
+• Python
+• MySQL / SQL
+• TypeScript
 
-**Infrastructure & Operations**
-- Docker / Docker Compose
-- Linux environments
-- DNS and email deliverability (SPF, DKIM, DMARC)
-- Hosting and deployment support
+Frontend
+• Vue.js
+• React
+• Next.js
 
----
+Automation & Integrations
+• REST APIs
+• Webhooks
+• n8n
+• Event-driven workflows
 
-## Featured Project
+Infrastructure & Operations
+• Docker
+• Linux environments
+• Deployment and hosting management
+• Email infrastructure (SPF, DKIM, DMARC)
+• DNS configuration
 
-### Automated Catalog Ingestion Pipeline
+───────────────
 
-An end-to-end automation pipeline to ingest supplier catalogs (spreadsheets and image archives), process and normalize media assets, and generate **CMS-ready product manifests** for publication.
+FEATURED PROJECT
 
-Key aspects:
-- Media processing and optimization (WebP)
-- Detection of colors and materials from filenames
-- Manifest-based data contracts
-- Separation between ingestion and publication stages
-- Reprocessable and production-safe workflows
+Automated Catalog Ingestion Pipeline
 
-🔗 https://github.com/kaicdteodoro/automated-catalog-ingestion-pipeline
+An automation architecture designed to ingest supplier catalogs (spreadsheets and image archives), normalize structured and media data, and generate CMS-ready product manifests.
 
----
+Key characteristics:
 
-## How I work
+• Media processing and optimization
+• Structured manifest-based data contracts
+• Separation between ingestion and publication stages
+• Reprocessable and idempotent workflows
+• Production-safe execution
 
-- Prefer **clarity over cleverness**
-- Favor **incremental and reversible changes** in production systems
-- Focus on **long-term maintainability** rather than short-term hacks
-- Treat automation as a **means to reduce operational friction**, not an end in itself
+GitHub: [https://github.com/kaicdteodoro/automated-catalog-ingestion-pipeline](https://github.com/kaicdteodoro/automated-catalog-ingestion-pipeline)
 
----
+───────────────
 
-## Contact
+HOW I APPROACH ENGINEERING
 
-- LinkedIn: https://www.linkedin.com/in/kaic-diniz-teodoro
+• Systems over features
+• Reliability over speed
+• Clarity over cleverness
+• Long-term architecture over temporary fixes
